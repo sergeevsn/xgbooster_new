@@ -1,3 +1,10 @@
-.qmake.stash
-lib/
-include/
+# Игнорировать все файлы и папки
+*
+
+# Но отслеживать папку src
+!src/
+!src/**
+
+# И отслеживать README.md и xgbgui.pro в корне
+!README.md
+!xgbgui.pro

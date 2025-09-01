@@ -159,7 +159,7 @@ void XGBClassifier::Fit(const QVector<QVector<double>>& X,
         QVector<float> sample_weights(y_encoded.size(), 1.0f);
         for (int i = 0; i < stabilizer.size(); ++i) {
             float s = stabilizer[i];
-            sample_weights[i] = 1.0f - 0.9f * s;
+            sample_weights[i] = 1.0f + 0.9f * s;
             if (sample_weights[i] < 0.01f)
                 sample_weights[i] = 0.01f;
         }
